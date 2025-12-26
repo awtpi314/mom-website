@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex gap-8 items-center justify-center px-4 grow relative">
+    <div className="flex flex-col gap-8 justify-center px-4 grow relative">
       <div
         className="w-full h-full antialiased absolute left-0 top-0 overflow-hidden -z-10"
         style={{ clipPath: "polygon(60% 0%, 100% 0%, 100% 100%, 40% 100%)" }}
@@ -28,14 +28,14 @@ export default function Home() {
           className="object-cover h-full blur-md brightness-75"
         />
       </div>
-      <Card className="basis-1/2 flex items-center justify-center p-4">
-        <Text>
+      <Card className="basis-1/2 flex items-center justify-center p-4 max-w-1/2">
+        <Text size="6">
           At El Roi Quilts we handcraft quilts that serve a single purpose: to
           glorify God through our workmanship.
         </Text>
       </Card>
-      <Card className="basis-1/2 flex items-center justify-center p-4">
-        <Text>
+      <Card className="basis-1/2 flex items-center justify-center p-4 max-w-1/2">
+        <Text size="6">
           We stand on the gospel of Jesus Christ. In the beginning when God
           created the world, he created it perfect. Humanity was a part of this
           perfect creation. However, sin entered the world through the actions

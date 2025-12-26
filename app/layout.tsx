@@ -20,7 +20,7 @@ export default function RootLayout({
       <body className="w-full h-full overflow-hidden">
         <ThemeProvider attribute="class">
           <Theme className="w-full h-full flex flex-col" accentColor="grass">
-            <div className="h-12">
+            <div className="h-18">
               <AppBar />
             </div>
             <div className="flex-1 flex flex-col">{children}</div>
